@@ -12,7 +12,7 @@ show_peptide_protein_project: false
 # Site Settings
 title                    : "Jing Xu"
 description              : "AI for bioactive peptide discovery, bioinformatics and computational biology."
-repository               : "joy50706/joy50706.github.io"
+repository               : "jingxu-lab/jingxu-lab.github.io"
 google_scholar_stats_use_cdn : true
 
 # google analytics
@@ -41,7 +41,7 @@ author:
   flickr           :
   facebook         :
   foursquare       :
-  github           : "joy50706"
+  github           : "jingxu-lab"
   google_plus      :
   keybase          :
   instagram        :
@@ -168,5 +168,5 @@ compress_html:
   ignore:
     envs: development
 
-url: "https://joy50706.github.io"
+url: "https://jingxu-lab.github.io"
 baseurl: ""

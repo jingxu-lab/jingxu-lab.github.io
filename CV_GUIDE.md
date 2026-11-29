@@ -10,7 +10,7 @@ git commit -m "Update CV"
 git push
 ```
 
-网站 CV 地址保持为 https://joy50706.github.io/CV_JX.pdf 。
+网站 CV 地址保持为 https://jingxu-lab.github.io/CV_JX.pdf 。
 生成的 PDF 在发布时覆盖网站中的旧版本，不会自动提交回 Git 仓库。
 本地仓库中的 CV_JX.pdf 是快照，最新在线版本以网站为准。
 
