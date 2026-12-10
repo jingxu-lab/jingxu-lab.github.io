@@ -1,55 +1,55 @@
 {
   "source": "Google Scholar",
   "profile_url": "https://scholar.google.com.au/citations?hl=en&user=oEvieAoAAAAJ&pagesize=100",
-  "updated_at": "2026-11-27T01:35:55.210642+00:00",
+  "updated_at": "2026-12-10T21:03:30.137018+00:00",
   "metrics": {
     "citations": {
-      "all": 870,
-      "since_2021": 860
+      "all": 893,
+      "since_2021": 883
     },
     "h_index": {
       "all": 12,
       "since_2021": 12
     },
     "i10_index": {
-      "all": 13,
-      "since_2021": 12
+      "all": 14,
+      "since_2021": 13
     }
   },
   "publications": [
     {
       "title": "Comprehensive assessment of machine learning-based methods for predicting antimicrobial peptides",
-      "citations": 206,
+      "citations": 210,
       "year": 2021,
       "author_publication_id": "oEvieAoAAAAJ:p__nRnzSRKYC"
     },
     {
       "title": "iAMPCN: a deep-learning approach for identifying antimicrobial peptides and their functional activities",
-      "citations": 151,
+      "citations": 157,
       "year": 2023,
       "author_publication_id": "oEvieAoAAAAJ:i_7YvbSbtFEC"
     },
     {
       "title": "Positive-unlabeled learning in bioinformatics and computational biology: a brief review",
-      "citations": 116,
+      "citations": 118,
       "year": 2022,
       "author_publication_id": "oEvieAoAAAAJ:L7CI7m0gUJcC"
     },
     {
       "title": "Antimicrobial peptide identification using multi-scale convolutional network",
-      "citations": 110,
+      "citations": 112,
       "year": 2019,
       "author_publication_id": "oEvieAoAAAAJ:ML0RJ9NH7IQC"
     },
     {
       "title": "eCAMI: simultaneous classification and motif identification for enzyme annotation",
-      "citations": 58,
+      "citations": 59,
       "year": 2020,
       "author_publication_id": "oEvieAoAAAAJ:u-x6o8ySG0sC"
     },
     {
       "title": "Knowledge gaps in immune response and immunotherapy involving nanomaterials: Databases and artificial intelligence for material design",
-      "citations": 57,
+      "citations": 58,
       "year": 2021,
       "author_publication_id": "oEvieAoAAAAJ:Z5m8FVwuT1cC"
     },
@@ -61,25 +61,25 @@
     },
     {
       "title": "ASPIRER: a new computational approach for identifying non-classical secreted proteins based on deep learning",
-      "citations": 31,
+      "citations": 32,
       "year": 2022,
       "author_publication_id": "oEvieAoAAAAJ:rCNdntzdTkkC"
     },
     {
       "title": "Multimodal geometric learning for antimicrobial peptide identification by leveraging alphafold2-predicted structures and surface features",
-      "citations": 23,
+      "citations": 24,
       "year": 2025,
       "author_publication_id": "oEvieAoAAAAJ:lK9BDNCuzFgC"
     },
     {
       "title": "Copra: Bridging cross-domain pretrained sequence models with complex structures for protein-rna binding affinity prediction",
-      "citations": 15,
+      "citations": 17,
       "year": 2025,
       "author_publication_id": "oEvieAoAAAAJ:oursBaop5wYC"
     },
     {
       "title": "Multi-modality data-driven analysis of diagnosis and treatment of psoriatic arthritis",
-      "citations": 14,
+      "citations": 15,
       "year": 2023,
       "author_publication_id": "oEvieAoAAAAJ:MDX3w3dAD3YC"
     },
@@ -97,7 +97,7 @@
     },
     {
       "title": "Artificial intelligence in antibiotic discovery: Applications, challenges, and future outlook",
-      "citations": 8,
+      "citations": 10,
       "year": 2026,
       "author_publication_id": "oEvieAoAAAAJ:yIeBiWEAh44C"
     },
