@@ -9,6 +9,8 @@
 
 <span class="anchor" id="presentations"></span>
 # 💬 Conference Presentations
+- **2026:** Oral presentation, SAiGENCI Research Symposium, Adelaide.  
+  *“Machine-learning Analysis of the ENZAMET Trial”*
 - **2026:** Oral presentation, ABACBS 2026 · Microbes & Microbiome session, Melbourne.  
   *“Modification-aware screening of AI-generated peptides identifies potent antimicrobials with defined terminal chemistry”*
 - **2026:** Oral presentation, Adelaide Protein Group (APG) Annual Research Symposium, Adelaide.  
