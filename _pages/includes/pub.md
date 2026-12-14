@@ -4,6 +4,7 @@
 
 ## AI for Peptide and Antibiotic Discovery
 
+- <span class="pub-venue pub-status"><em>Nat. Biomed. Eng.</em> · Invited News &amp; Views (accepted)</span> **Integrative machine learning discovers effective peptides for siRNA delivery**. <span class="pub-authors"><em><strong><u>J. Xu</u>†</strong>, Z. Sun†, F. Li and J. Song.</em></span>
 - <span class="pub-venue"><em>Cell Biomater.</em>, 2026</span> **[Artificial Intelligence in Antibiotic Discovery: Applications, Challenges, and Future Outlook](https://doi.org/10.1016/j.celbio.2026.100445)**. <span class="pub-authors"><em><strong><u>J. Xu</u></strong>, C. Li, X. Wang, A. Y. Peleg, F. Li, J. Song and C. de la Fuente-Nunez.</em></span>
 - <span class="pub-venue"><em>bioRxiv</em>, 2026 (Preprint; pre-accepted by <em>Nature Communications</em>)</span> **[Modification-Aware AI Enables Terminal Chemical Modifications for Peptide Design and Discovers Potent Antimicrobials](https://doi.org/10.64898/2026.04.09.717597)**. <span class="pub-authors"><em><strong><u>J. Xu</u>†</strong>, M. D. T. Torres†, C. Li, J. Li, F. Li, J. Song and C. de la Fuente-Nunez.</em></span>
 - <span class="pub-venue"><em>Brief. Bioinform.</em>, 26(3), bbaf261, 2025</span> **[Multimodal Geometric Learning for Antimicrobial Peptide Identification by Leveraging AlphaFold2-Predicted Structures and Surface Features](https://doi.org/10.1093/bib/bbaf261)**. <span class="pub-authors"><em>Z. Sun†, <strong><u>J. Xu</u>†</strong>, Y. Zhang, Y. Zhang, Z. Wang, X. Wang, S. Li, Y. Guo, H.-H. Shen and J. Song.</em></span>
@@ -35,7 +36,6 @@
 
 ## Manuscripts Under Review
 
-- <span class="pub-venue pub-status"><em>Nat. Biomed. Eng.</em> · Invited News &amp; Views (under review)</span> **Integrative machine learning discovers effective peptides for siRNA delivery**. <span class="pub-authors"><em><strong><u>J. Xu</u>†</strong>, Z. Sun†, F. Li and J. Song.</em></span>
 - <span class="pub-venue pub-status"><em>Med. Res. Rev.</em> · Under review</span> **Decoding Functional LIR-Mediated Interfaces in Selective Autophagy through Computational Discovery**. <span class="pub-authors"><em><strong><u>J. Xu</u></strong>, Y. Hao and F. Li.</em></span>
 - <span class="pub-venue pub-status"><em>BMC Med.</em> · Invited Review (under review)</span> **Artificial intelligence for antimicrobial peptide design and translation**. <span class="pub-authors"><em><strong><u>J. Xu</u></strong>, F. Li, J. Song and C. de la Fuente-Nunez.</em></span>
 
