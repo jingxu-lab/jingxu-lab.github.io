@@ -1,6 +1,6 @@
 document.addEventListener("DOMContentLoaded", function () {
   var titleLinks = Array.prototype.slice.call(
-    document.querySelectorAll(".pub-venue + strong a")
+    document.querySelectorAll(".pub-venue + strong a, a[data-scholar-title]")
   );
 
   function normalizeTitle(value) {
@@ -32,8 +32,9 @@ document.addEventListener("DOMContentLoaded", function () {
       });
 
       titleLinks.forEach(function (link) {
-        var publication = publications[normalizeTitle(link.textContent)] ||
-          publications[relaxedTitle(link.textContent)];
+        var title = link.getAttribute("data-scholar-title") || link.textContent;
+        var publication = publications[normalizeTitle(title)] ||
+          publications[relaxedTitle(title)];
         if (!publication) return;
 
         var badge = document.createElement("span");
@@ -42,7 +43,7 @@ document.addEventListener("DOMContentLoaded", function () {
         badge.innerHTML =
           '<span class="citation-badge__label"><i class="fas fa-graduation-cap" aria-hidden="true"></i> Citations</span>' +
           '<span class="citation-badge__count">' + publication.citations + "</span>";
-        var authorBlock = link.parentElement.parentElement.querySelector(".pub-authors");
+        var authorBlock = link.closest("li").querySelector(".pub-authors");
         if (authorBlock) {
           authorBlock.insertAdjacentElement("beforebegin", badge);
         } else {
