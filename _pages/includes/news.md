@@ -1,4 +1,6 @@
 # 🔥 News
+- **2026/12/18:** *Nature Communications* has accepted our research article “Modification-aware screening of AI-generated peptides identifies potent antimicrobials with defined terminal chemistry”.
+- **2026/12/12:** *Nature Biomedical Engineering* has accepted our News &amp; Views article “Machine learning for mining of therapeutic siRNA delivery peptides”.
 - **2026/11/03:** I will give a 10-minute oral presentation at the 2026 SAiGENCI Research Symposium, 2026/12/10, AHMS Building, Adelaide.
 - **2026/09/25:** I will give a 10-minute oral presentation at [ABACBS 2026](https://www.abacbs.org/2026), 2026/11/16–20, RMIT University, Melbourne.
 - **2026/04/16:** Our review of AI in antibiotic discovery was published online in [Cell Biomaterials](https://doi.org/10.1016/j.celbio.2026.100445).
